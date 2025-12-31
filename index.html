@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Love Letter</title>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Slide 1: The Intro -->
+        <div id="slide1" class="slide active">
+            <h1>Welcome to my little thought...</h1>
+            <h2>Hey You 💕</h2>
+            <div class="image-container">
+                <img src="https://dl.dropboxusercontent.com/scl/fi/0s48om58ah6ejdkebcsyk/1817428_aeda9.png?rlkey=e3fo3rcb6ayd4g9p6hojk8khm&st=yxy7hgmv&dl=0" alt="Cute Cat">
+            </div>
+            <p>I wanted to do a tiny something because you mean a lot to me.</p>
+            <button class="button" onclick="nextSlide(1)">Open This 🌸</button>
+        </div>
+
+        <!-- Slide 2: The Envelope -->
+        <div id="slide2" class="slide">
+            <h2>Straight from my heart</h2>
+            <div class="envelope" onclick="openEnvelope()">
+                <span>💌</span>
+            </div>
+            <button class="button" onclick="nextSlide(2)">Just For You 💌</button>
+        </div>
+
+        <!-- Slide 3: The Letter -->
+        <div id="slide3" class="slide">
+            <h2>A Letter For You</h2>
+            <div class="letter-container">
+                <p>Hey Sayani❤️🧿✨, I know I messed up a little… and honestly, I never meant to hurt you.
+
+Over the past few days, I’ve been a bit distant, and now I realize that I haven’t been giving you the time and attention you truly deserve.
+
+Still, you stayed patient, tried to understand me, and stood by my side—and for that, I’m truly grateful from the bottom of my heart.
+
+I’m not promising to be perfect, but I do want to try—to slowly become better, for you and with you.
+
+Just remember this—you are incredibly special to me, and you always will be 🤍</p>
+            </div>
+            <button class="button" onclick="nextSlide(3)">Keep Going ✨</button>
+        </div>
+
+        <!-- Slide 4: The Music (Cassette Player) -->
+        <div id="slide4" class="slide">
+            <h2>Some Songs That Reminded Me Of You</h2>
+            <div class="cassette-container">
+                <div class="cassette">
+                    <div class="cassette-tape"></div>
+                    <div class="cassette-info">
+                        <h4>Zara Zara</h4>
+                        <p>Basically my heart.</p>
+                    </div>
+                </div>
+                <div class="cassette">
+                    <div class="cassette-tape"></div>
+                    <div class="cassette-info">
+                        <h4>Sahiba</h4>
+                        <p>I'd still choose you.</p>
+                    </div>
+                </div>
+                <div class="cassette">
+                    <div class="cassette-tape"></div>
+                    <div class="cassette-info">
+                        <h4>Dil Ka Jo Haal Hai</h4>
+                        <p>A song that captures my feelings.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="button" onclick="nextSlide(4)">One Last Thing ➜</button>
+        </div>
+
+        <!-- Slide 5: The Interactive Cards -->
+        <div id="slide5" class="slide">
+            <h2>Little Things I Messed Up (But Care About)</h2>
+            <div class="notes-container">
+                <div class="note" onclick="flipNote(this)">
+                    <div class="note-inner">
+                        <div class="note-front">
+                            Gussaaaa Bhutt krtii hai tum 😒😒
+                        </div>
+                        <div class="note-back">
+                            Thik kroo issko kaisa bhi
+                        </div>
+                    </div>
+                </div>
+                <div class="note" onclick="flipNote(this)">
+                    <div class="note-inner">
+                        <div class="note-front">
+                            I love you ❤️
+                        </div>
+                        <div class="note-back">
+                            Kuchiiiii Puchiiii✨
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="button" onclick="nextSlide(5)">The Grand Finale ➜</button>
+        </div>
+
+        <!-- Slide 6: Vertical Poster Collage -->
+        <div id="slide6" class="slide">
+            <h2>Some Beautiful Moments</h2>
+            <div class="vertical-poster">
+                <div class="poster-content">
+                    <div class="vertical-text left-text">
+                        <span>You're the center</span>
+                    </div>
+                    <div class="image-stack">
+                        <div class="image-frame">
+                            <img src="https://dl.dropboxusercontent.com/scl/fi/nxxb7q4l8v6y95108kvvy/WhatsApp-Image-2025-12-31-at-12.33.57-1.jpeg?rlkey=dfrvda9hh9id9tged0ad5gd88&st=3348mg82&dl=0" alt="Memory 1" class="poster-image">
+                        </div>
+                        <div class="image-frame">
+                            <img src="https://dl.dropboxusercontent.com/scl/fi/bzv5zgkyqqtxvatcccgu9/WhatsApp-Image-2025-12-31-at-12.33.57.jpeg?rlkey=zc9rva3sognv9trqeey25ajxz&st=o23fvk3j&dl=0" alt="Memory 2" class="poster-image">
+                        </div>
+                        <div class="image-frame">
+                            <img src="https://dl.dropboxusercontent.com/scl/fi/rkt1yi7c6gdso6jj6pncy/WhatsApp-Image-2025-12-31-at-12.41.17.jpeg?rlkey=o2ocr65g36x6b9d4la8k0xamf&st=xgww8xtj&dl=0" alt="Memory 3" class="poster-image">
+                        </div>
+                    </div>
+                    <div class="vertical-text right-text">
+                        <span>❤️🧿✨</span>
+                    </div>
+                </div>
+                <div class="bottom-text">
+                    <p>Of my life</p>
+                </div>
+            </div>
+            <button class="button" onclick="nextSlide(6)">Continue ➜</button>
+        </div>
+
+        <!-- Slide 7: First Question -->
+        <div id="slide7" class="slide">
+            <h2>Wait...</h2>
+            <div class="image-container-large">
+                <img src="https://dl.dropboxusercontent.com/scl/fi/snuvw6rc0azesj96ndrei/Screenshot-2025-12-31-130905.png?rlkey=hmfjw3bt948lfn6edawev6ik6&st=1wdeyzm0&dl=0" alt="Love Question" class="centered-image">
+            </div>
+            <p class="question-text">Do you love me?</p>
+            <div class="button-group">
+                <button class="button yes-button" onclick="goToSlide(10)">YES</button>
+                <button class="button no-button" onclick="goToSlide(8)">NO</button>
+            </div>
+        </div>
+
+        <!-- Slide 8: Second Chance -->
+        <div id="slide8" class="slide">
+            <h2>Wait...</h2>
+            <div class="image-container-large">
+                <img src="https://dl.dropboxusercontent.com/scl/fi/a6h9zdya1jeieu6ytn6ak/Screenshot-2025-12-31-130942.png?rlkey=hoqpsvje3tsvmaotcoh65cb0l&st=hbbyd9bx&dl=0" alt="Second Chance" class="centered-image">
+            </div>
+            <p class="question-text">I am asking you again Do You Love me?</p>
+            <div class="button-group">
+                <button class="button yes-button" onclick="goToSlide(10)">YES</button>
+                <button class="button no-button" onclick="goToSlide(9)">NO</button>
+            </div>
+        </div>
+
+        <!-- Slide 9: Last Chance -->
+        <div id="slide9" class="slide">
+            <h2>Wait...</h2>
+            <div class="image-container-large">
+                <img src="https://dl.dropboxusercontent.com/scl/fi/7aexo79ovpxegf2w0i9xy/Screenshot-2025-12-31-131107.png?rlkey=ol78lxb5wbrx2n586ag1r5lzs&st=z06s607o&dl=0" alt="Last Chance" class="centered-image">
+            </div>
+            <p class="question-text">No more running This time, you HAVE to love me!!!</p>
+            <div class="button-group">
+                <button class="button yes-button" onclick="goToSlide(10)">YES ❤️</button>
+            </div>
+        </div>
+
+        <!-- Slide 10: Special Confirmation -->
+        <div id="slide10" class="slide">
+            <h2>You're my everything</h2>
+            <div class="image-container-large">
+                <img src="https://dl.dropboxusercontent.com/scl/fi/y6vpabtm8tqi1uxxvtgew/Screenshot-2025-12-31-131022.png?rlkey=sh92u4qf96rg5p8cfsvzvyp4v&st=i16gd7h3&dl=0" alt="Special Moment" class="centered-image">
+            </div>
+            <p class="confirmation-text">I'm so happy you said yes! This means the world to me.</p>
+            <button class="button" onclick="goToSlide(11)">Continue ➜</button>
+        </div>
+
+        <!-- Slide 11: Final Love Confirmation -->
+        <div id="slide11" class="slide">
+            <h2>My Forever</h2>
+            <div class="heart-container-large">
+                <div class="heart">💕🧿</div>
+            </div>
+            <p class="confirmation-text">You make my heart feel at home. Every day with you is a gift I treasure. Thank you for being my everything.</p>
+            <div class="footer">Forever yours,Shivam ✨</div>
+            <button class="button" onclick="restartExperience()">Experience Again</button>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
